@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "personal",
   "package": "br.umpasso.app",
-  "versionName": "3.12.2",
-  "versionCode": 33,
-  "size": 230344,
-  "sha256": "f98e0266934fefcc17723c7ac2598d8add3613dca5ee88f25631f2423481b6ef",
-  "notesPt": "Novo encerramento do dia em tela inteira no celular, com reflexão e progresso em destaque. Reveja a conclusão do dia pela tela inicial.",
-  "notesEn": "New immersive day completion screen on mobile, with clear progress and an elegant reflection. Revisit the completed day from Home."
+  "versionName": "3.12.3",
+  "versionCode": 34,
+  "size": 316434,
+  "sha256": "27774e113f939a93162014685b4e3eb21366cbe92569fddaab95a5fc58f0a79d",
+  "notesPt": "Encerramento cinematográfico do dia: a escada do Um Passo, reflexão editorial, data e progresso. Imagem disponível offline.",
+  "notesEn": "Cinematic day completion: the Um Passo stairs, an editorial reflection, date and progress. Artwork available offline."
 }
