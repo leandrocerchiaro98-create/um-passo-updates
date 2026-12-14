@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "channel": "personal",
+  "package": "br.umpasso.app",
+  "versionName": "3.12.0",
+  "versionCode": 31,
+  "size": 201602,
+  "sha256": "00b1d7c0b92474a2432b5da2323060ec8b6b4e7cf3f6ebe55f3e7e880e221e85",
+  "notesPt": "Atualizações dentro do app, melhorias de rotina, energia, tradução e relatórios.",
+  "notesEn": "In-app updates, routine, energy, translation and report improvements."
+}

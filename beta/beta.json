@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "package": "br.umpasso.beta",
+  "versionName": "3.12.0",
+  "versionCode": 31,
+  "size": 201602,
+  "sha256": "b9e15bcb0bb32b071de7b595889ee5b119fbd24d1d6e7145f50728c3006d36b4",
+  "notesPt": "Atualizações dentro do app, melhorias de rotina, energia, tradução e relatórios.",
+  "notesEn": "In-app updates, routine, energy, translation and report improvements."
+}
