@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "package": "br.umpasso.beta",
-  "versionName": "3.12.4",
-  "versionCode": 35,
+  "versionName": "3.12.5",
+  "versionCode": 36,
   "size": 316434,
-  "sha256": "66087061208d70464d84dc741c0c4e30fd361fddfc55fe243a3bb20cd779f40f",
-  "notesPt": "Excluir medicamentos com confirmação, simplificar a configuração de rotina e retirar a caixa de pensamentos. Interface preservada.",
-  "notesEn": "Delete medications with confirmation, simplify routine setup and remove the thought box. Interface preserved."
+  "sha256": "dd8aa3f330f4cd0e86891e5095d4b5c022345728faf1039bc5fc9126d664de8a",
+  "notesPt": "Correções da 3.12.4 e consulta de atualização sem cache, com verificação alternativa no GitHub. Interface preservada.",
+  "notesEn": "3.12.4 fixes and cache-free update check with alternate GitHub verification. Interface preserved."
 }
