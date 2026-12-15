@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "package": "br.umpasso.beta",
-  "versionName": "3.13.1",
-  "versionCode": 39,
+  "versionName": "3.13.2",
+  "versionCode": 40,
   "size": 336914,
-  "sha256": "800e1c1d482e3998402604afa9d11cb26fc0f1d0465c6c5af583a2fa77efa997",
-  "notesPt": "Módulos em grade, modo foco simplificado, evolução integrada e planejamento que considera períodos e compromissos.",
-  "notesEn": "Module grid, simpler focus, integrated progress and schedule-aware planning."
+  "sha256": "acfe15705db65228a809194351d9b05c655ada00b0755d3670c3873b493debe6",
+  "notesPt": "Módulos em grade, foco simplificado com tipografia refinada, evolução integrada e planejamento atento a períodos e compromissos.",
+  "notesEn": "Module grid, simpler focus with refined timer typography, integrated progress and schedule-aware planning."
 }
