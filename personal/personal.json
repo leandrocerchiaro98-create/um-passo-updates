@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "personal",
   "package": "br.umpasso.app",
-  "versionName": "3.12.3",
-  "versionCode": 34,
+  "versionName": "3.12.4",
+  "versionCode": 35,
   "size": 316434,
-  "sha256": "27774e113f939a93162014685b4e3eb21366cbe92569fddaab95a5fc58f0a79d",
-  "notesPt": "Encerramento cinematográfico do dia: a escada do Um Passo, reflexão editorial, data e progresso. Imagem disponível offline.",
-  "notesEn": "Cinematic day completion: the Um Passo stairs, an editorial reflection, date and progress. Artwork available offline."
+  "sha256": "d95722db05c94d5767a13ed14e564017016db9c741250a3f0162e6672b849d64",
+  "notesPt": "Excluir medicamentos com confirmação, simplificar a configuração de rotina e retirar a caixa de pensamentos. Interface preservada.",
+  "notesEn": "Delete medications with confirmation, simplify routine setup and remove the thought box. Interface preserved."
 }

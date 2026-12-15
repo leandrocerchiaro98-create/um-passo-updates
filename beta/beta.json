@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "package": "br.umpasso.beta",
-  "versionName": "3.12.3",
-  "versionCode": 34,
+  "versionName": "3.12.4",
+  "versionCode": 35,
   "size": 316434,
-  "sha256": "07464a21b5b2fbb4e58242f0bc6a22b7078a39878c64c00946648f79ff0f9cc7",
-  "notesPt": "Encerramento cinematográfico do dia: a escada do Um Passo, reflexão editorial, data e progresso. Imagem disponível offline.",
-  "notesEn": "Cinematic day completion: the Um Passo stairs, an editorial reflection, date and progress. Artwork available offline."
+  "sha256": "66087061208d70464d84dc741c0c4e30fd361fddfc55fe243a3bb20cd779f40f",
+  "notesPt": "Excluir medicamentos com confirmação, simplificar a configuração de rotina e retirar a caixa de pensamentos. Interface preservada.",
+  "notesEn": "Delete medications with confirmation, simplify routine setup and remove the thought box. Interface preserved."
 }
