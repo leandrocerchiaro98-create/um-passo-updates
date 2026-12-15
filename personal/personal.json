@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "personal",
   "package": "br.umpasso.app",
-  "versionName": "3.13.3",
-  "versionCode": 41,
-  "size": 336914,
-  "sha256": "2c13d61121606dec2b800ee85bcf0841587135c3945a0bcb27fd6e64d0eb95ae",
-  "notesPt": "Planejar em grade, rotina com turnos de manhã, tarde e noite e adição direta de atividades por turno.",
-  "notesEn": "Planning grid, morning, afternoon and evening routines, and direct activity creation for each shift."
+  "versionName": "3.14.0",
+  "versionCode": 42,
+  "size": 341010,
+  "sha256": "69a595963072d7839c68d345775cd38344b50d6730c86ab90a53a9b24fc650fa",
+  "notesPt": "Seletores com o tema do app, busca em listas longas e atividades por turno no foco.",
+  "notesEn": "Themed choices with search for long lists and focus activities grouped by time of day."
 }
