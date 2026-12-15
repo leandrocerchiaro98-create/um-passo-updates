@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "package": "br.umpasso.beta",
-  "versionName": "3.12.6",
-  "versionCode": 37,
-  "size": 320530,
-  "sha256": "e913c885aad600e28322e10870fd3187162c13afa19ba3b581f79753a396d03f",
-  "notesPt": "Novo acabamento visual de Perfil, backup, transferência, diagnóstico e atualizações. Mais espaço e clareza, com a mesma navegação, temas e funções.",
-  "notesEn": "Refined Profile, backups, transfers, diagnostics and updates. Clearer spacing and hierarchy, with the same navigation, themes and features."
+  "versionName": "3.13.0",
+  "versionCode": 38,
+  "size": 332818,
+  "sha256": "57926278e11115ad34e82b6e177c116fb5a671a54c38fc49b4c24b373af3e15b",
+  "notesPt": "Minha rotina integra tarefas e rotinas. Planejamento por tempo e disposição, alarmes reorganizados, módulos personalizáveis e acabamento visual em metas, alimentação e atividades.",
+  "notesEn": "Unified activities and routines, time and energy planning, clearer alarms, customizable modules and refined goals, nutrition and activity layouts."
 }

@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "personal",
   "package": "br.umpasso.app",
-  "versionName": "3.12.6",
-  "versionCode": 37,
-  "size": 320530,
-  "sha256": "7e50aecd483217fb7ddb8155f0ec1d27462d02fe59af7e1ab1a68e670b590701",
-  "notesPt": "Novo acabamento visual de Perfil, backup, transferência, diagnóstico e atualizações. Mais espaço e clareza, com a mesma navegação, temas e funções.",
-  "notesEn": "Refined Profile, backups, transfers, diagnostics and updates. Clearer spacing and hierarchy, with the same navigation, themes and features."
+  "versionName": "3.13.0",
+  "versionCode": 38,
+  "size": 332818,
+  "sha256": "327ba835cfe49ce7e0f03d6ed66657b2dace5f189cb3d5aa8efa6c78a0dc08fd",
+  "notesPt": "Minha rotina integra tarefas e rotinas. Planejamento por tempo e disposição, alarmes reorganizados, módulos personalizáveis e acabamento visual em metas, alimentação e atividades.",
+  "notesEn": "Unified activities and routines, time and energy planning, clearer alarms, customizable modules and refined goals, nutrition and activity layouts."
 }
