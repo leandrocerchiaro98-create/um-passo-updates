@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "package": "br.umpasso.beta",
-  "versionName": "3.14.0",
-  "versionCode": 42,
-  "size": 341010,
-  "sha256": "5f644207665827bef240357d988823fcadd72a189dd54b40b9eabed4d6984056",
-  "notesPt": "Seletores com o tema do app, busca em listas longas e atividades por turno no foco.",
-  "notesEn": "Themed choices with search for long lists and focus activities grouped by time of day."
+  "versionName": "3.15.2",
+  "versionCode": 45,
+  "size": 345106,
+  "sha256": "57b86375034f4a8bec873b0b84cc609f6498d1ff77b00f10cb7d7f242c2cabed",
+  "notesPt": "Check-up de alarmes, histórico por categoria e toque compartilhado para alarmes de sono simultâneos. Teste com a tela bloqueada.",
+  "notesEn": "Alarm check, alert history by category and shared playback for overlapping sleep alarms. Test with your screen locked."
 }
