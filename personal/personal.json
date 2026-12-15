@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "personal",
   "package": "br.umpasso.app",
-  "versionName": "3.12.5",
-  "versionCode": 36,
-  "size": 316434,
-  "sha256": "f2a68f36880ef7f34b4ab94dcb2454ca9048f64cc07bbdd746d011ec1cbc3ff0",
-  "notesPt": "Correções da 3.12.4 e consulta de atualização sem cache, com verificação alternativa no GitHub. Interface preservada.",
-  "notesEn": "3.12.4 fixes and cache-free update check with alternate GitHub verification. Interface preserved."
+  "versionName": "3.12.6",
+  "versionCode": 37,
+  "size": 320530,
+  "sha256": "7e50aecd483217fb7ddb8155f0ec1d27462d02fe59af7e1ab1a68e670b590701",
+  "notesPt": "Novo acabamento visual de Perfil, backup, transferência, diagnóstico e atualizações. Mais espaço e clareza, com a mesma navegação, temas e funções.",
+  "notesEn": "Refined Profile, backups, transfers, diagnostics and updates. Clearer spacing and hierarchy, with the same navigation, themes and features."
 }
