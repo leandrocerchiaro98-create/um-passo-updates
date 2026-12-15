@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "personal",
   "package": "br.umpasso.app",
-  "versionName": "3.13.2",
-  "versionCode": 40,
+  "versionName": "3.13.3",
+  "versionCode": 41,
   "size": 336914,
-  "sha256": "d3454579827e703c067c5217cdd7125ac402357a0444a69bc04caa77908f8933",
-  "notesPt": "Módulos em grade, foco simplificado com tipografia refinada, evolução integrada e planejamento atento a períodos e compromissos.",
-  "notesEn": "Module grid, simpler focus with refined timer typography, integrated progress and schedule-aware planning."
+  "sha256": "2c13d61121606dec2b800ee85bcf0841587135c3945a0bcb27fd6e64d0eb95ae",
+  "notesPt": "Planejar em grade, rotina com turnos de manhã, tarde e noite e adição direta de atividades por turno.",
+  "notesEn": "Planning grid, morning, afternoon and evening routines, and direct activity creation for each shift."
 }
